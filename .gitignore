@@ -1,0 +1,5 @@
+
+.DS_Store
+data/ground_truth.csv
+data/*.csv
+data/out_*.json
